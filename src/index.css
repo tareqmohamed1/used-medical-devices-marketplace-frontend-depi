@@ -1,0 +1,11 @@
+/* ReCare — Figma design tokens (kept in sync with App.css). */
+
+:root {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: #1a2b3c;
+  background: #f7f8f4;
+}
+
+body { margin: 0; }
+
+html[data-theme="dark"] { background: #0e1513; color: #e8f0ec; }
